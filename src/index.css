@@ -1,0 +1,16 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&family=Outfit:wght@100..900&family=Urbanist:ital,wght@0,100..900;1,100..900&display=swap');
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+* {
+  font-family: "Manrope", system-ui, -apple-system, sans-serif;
+  font-weight: 500;
+}
+
+/* This is the key part — define it as --color-primary */
+@theme {
+  --color-primary: #5044e5;
+  /* Optional: add opacity support & nicer hover states automatically */
+  /* --color-primary/10: color-mix(in oklab, #5044e5 10%, transparent); etc. — but not needed for basics */
+}
